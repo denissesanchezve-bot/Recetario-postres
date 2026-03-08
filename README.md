@@ -30,3 +30,63 @@ Las personas que visiten el proyecto podrán:
 	•	Sugerir nuevas recetas
 	•	Compartir sus propios postres
 	•	Comentar ideas o mejoras para el recetario
+
+
+	
+
+1. Pastel de chocolate
+
+Ingredientes:
+	•	2 tazas de harina
+	•	1 taza de azúcar
+	•	1 taza de cacao en polvo
+	•	2 huevos
+	•	1 taza de leche
+	•	1 cucharadita de polvo para hornear
+
+Preparación:
+	1.	Precalienta el horno a 180 °C.
+	2.	Mezcla la harina, azúcar, cacao y polvo para hornear.
+	3.	Agrega los huevos y la leche y mezcla bien.
+	4.	Vierte la mezcla en un molde.
+	5.	Hornea durante 30–35 minutos.
+
+
+
+2. Pastel de vainilla
+
+Ingredientes:
+	•	2 tazas de harina
+	•	1 taza de azúcar
+	•	2 huevos
+	•	1 taza de leche
+	•	1 cucharadita de esencia de vainilla
+	•	1 cucharadita de polvo para hornear
+
+Preparación:
+	1.	Precalienta el horno a 180 °C.
+	2.	Mezcla la harina, azúcar y polvo para hornear.
+	3.	Agrega los huevos, la leche y la vainilla.
+	4.	Mezcla hasta obtener una masa suave.
+	5.	Hornea 30 minutos.
+
+
+
+3. Pastel de limón
+
+Ingredientes:
+	•	2 tazas de harina
+	•	1 taza de azúcar
+	•	2 huevos
+	•	1 taza de leche
+	•	Jugo de 1 limón
+	•	1 cucharadita de polvo para hornear
+
+Preparación:
+	1.	Precalienta el horno a 180 °C.
+	2.	Mezcla la harina, azúcar y polvo para hornear.
+	3.	Agrega huevos, leche y jugo de limón.
+	4.	Mezcla bien hasta que quede uniforme.
+	5.	Hornea durante 30 minutos.
+
+	
